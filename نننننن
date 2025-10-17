@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="موقع عصري لعرض محتوى جذاب — تصميم سريع الاستجابة، مناسب للشبكات الاجتماعية والمدونات والفيديوهات." />
+  <meta name="keywords" content="محتوى، ترند، فيديو، مدونة، تصميم، موقع" />
+  <meta property="og:title" content="ترند الآن — محتوى يلفت الانتباه" />
+  <meta property="og:description" content="موقع تجريبي بتصميم أنيق لزيادة التفاعل والمشاهدات. انسخ والصق وخصصه بسرعة." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=80" />
+  <meta property="og:type" content="website" />
+  <title>ترند الآن — محتوى يلفت الانتباه</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#ff6b6b;--muted:#94a3b8;--glass: rgba(255,255,255,0.04)}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:linear-gradient(180deg,#071026 0%, #071827 100%);color:#e6eef8}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:28px auto;padding:20px}
+
+    /* Header */
+    header{display:flex;gap:16px;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#ff9a9e);display:flex;align-items:center;justify-content:center;font-weight:700;color:#081223}
+    h1{font-size:20px;margin:0}
+    .tag{color:var(--muted);font-size:13px}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:24px;margin-top:22px;align-items:center}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));backdrop-filter:blur(6px);padding:20px;border-radius:14px;box-shadow:0 8px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+    .headline{font-size:28px;margin:0 0 8px}
+    .lead{color:var(--muted);line-height:1.6}
+    .cta-row{display:flex;gap:12px;margin-top:16px}
+    .btn{padding:10px 16px;border-radius:10px;font-weight:600;cursor:pointer;border:0}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),#ff9a9e);color:#081223}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+    /* Trending feed */
+    .feed{display:flex;flex-direction:column;gap:12px}
+    .post{display:flex;gap:12px;align-items:center}
+    .thumb{width:94px;height:66px;border-radius:8px;flex-shrink:0;overflow:hidden;background:#071a2b}
+    .meta{flex:1}
+    .title{font-weight:700;margin:0}
+    .meta .small{color:var(--muted);font-size:13px}
+
+    /* Sidebar stats */
+    .stats{display:grid;gap:12px}
+    .stat{display:flex;align-items:center;justify-content:space-between;background:var(--glass);padding:12px;border-radius:10px}
+    .stat .num{font-weight:800}
+
+    /* Gallery */
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+    .tile{border-radius:10px;overflow:hidden;height:120px;background-size:cover;background-position:center}
+
+    footer{margin:30px 0;color:var(--muted);font-size:14px;text-align:center}
+
+    /* Responsive */
+    @media (max-width:920px){.hero{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)} }
+    @media (max-width:560px){.container{padding:14px}.gallery{grid-template-columns:1fr}.logo{width:48px;height:48px}}
+
+    /* small animations */
+    .pulse{animation:pulse 3s ease-in-out infinite}
+    @keyframes pulse{0%{transform:translateY(0)}50%{transform:translateY(-4px)}100%{transform:translateY(0)}}
+
+    /* input */
+    .input{width:100%;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">T</div>
+        <div>
+          <h1>ترند الآن</h1>
+          <div class="tag">محتوى في الصدارة — قصير، بصري، قابل للمشاركة</div>
+        </div>
+      </div>
+      <nav>
+        <a class="tag" href="#" aria-label="الرئيسية">الرئيسية</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card">
+        <h2 class="headline">محتوى يجذب الأنظار — بسيط وسريع</h2>
+        <p class="lead">هذا قالب صفحة رئيسية مُصمَّم لزيادة التفاعل: صور جذابة، عناوين قوية، ومناطق واضحة للفيديو والمشاركات القصيرة. انسخ، عدّل، وانشر على أي استضافة ثابتة (GitHub Pages، Netlify، Vercel).</p>
+        <div class="cta-row">
+          <button class="btn btn-primary pulse">تابع الآن</button>
+          <button class="btn btn-ghost">شارك</button>
+        </div>
+
+        <div style="margin-top:18px">
+          <h3 style="margin:0 0 8px">ماذا تضيف لجذب المشاهدين؟</h3>
+          <ul style="color:var(--muted);margin:0 0 0 18px;padding:0;line-height:1.7">
+            <li>عناوين قصيرة وواضحة.</li>
+            <li>صور أو لقطات فيديو مربّعة أو عمودية للهواتف.</li>
+            <li>وصف جذاب + دعوة للفعل (CTA).</li>
+          </ul>
+        </div>
+      </div>
+
+      <aside class="card stats">
+        <div class="stat"><div><strong>اليوم</strong><div class="small" style="color:var(--muted)">أفكار جديدة</div></div><div class="num">+28%</div></div>
+        <div class="stat"><div><strong>مشاركة</strong><div class="small" style="color:var(--muted)">سهل للمشاركة</div></div><div class="num">شارك</div></div>
+        <div style="margin-top:12px">
+          <h4 style="margin:0 0 8px">اشترك لتجارب أكثر</h4>
+          <form onsubmit="event.preventDefault();alert('شكراً! انسخ كود HTML هذا إلى استضافتك.');">
+            <input class="input" placeholder="بريدك الإلكتروني" type="email" required />
+            <div style="height:10px"></div>
+            <button class="btn btn-primary" type="submit">اشترك</button>
+          </form>
+        </div>
+      </aside>
+    </section>
+
+    <section style="margin-top:18px;display:flex;gap:20px;flex-direction:column">
+      <div class="card">
+        <h3 style="margin-top:0">المشاركات الرائجة</h3>
+        <div class="feed">
+          <article class="post">
+            <div class="thumb"><img loading="lazy" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800&q=60" alt="" style="width:100%;height:100%;object-fit:cover"></div>
+            <div class="meta">
+              <p class="title">خمسة أفكار لمقاطع قصيرة تحصل على مشاهدات</p>
+              <div class="small">قراءة 2 دقيقة — 5٬421 مشاهدة</div>
+            </div>
+          </article>
+
+          <article class="post">
+            <div class="thumb"><img loading="lazy" src="https://images.unsplash.com/photo-1520975912895-4f3a4f8d7b12?w=800&q=60" alt="" style="width:100%;height:100%;object-fit:cover"></div>
+            <div class="meta">
+              <p class="title">كيف تصنع غلاف فيديو يجذب على الهاتف؟</p>
+              <div class="small">قراءة 1 دقيقة — 3٬982 مشاهدة</div>
+            </div>
+          </article>
+
+          <article class="post">
+            <div class="thumb"><img loading="lazy" src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800&q=60" alt="" style="width:100%;height:100%;object-fit:cover"></div>
+            <div class="meta">
+              <p class="title">قالب نصوص سريعة للتعليقات</p>
+              <div class="small">قابل لإعادة الاستخدام — 2٬140 مشاركة</div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin-top:0">معرض سريع</h3>
+        <div class="gallery">
+          <div class="tile" style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=60')"></div>
+          <div class="tile" style="background-image:url('https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=800&q=60')"></div>
+          <div class="tile" style="background-image:url('https://images.unsplash.com/photo-1503342217505-b0a15a3d1d24?w=800&q=60')"></div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      ✨ صمِّم، جرِّب، وشارك — هذا مجرد نموذج. حرر النصوص والصور لتطابق محتواك.
+    </footer>
+  </div>
+
+  <script>
+    // Script صغير لزيادة التفاعل التجريبي
+    document.querySelectorAll('.post').forEach(p=>{
+      p.addEventListener('click', ()=>{
+        p.style.transform='translateX(6px)';
+        setTimeout(()=>p.style.transform='translateX(0)',220);
+        alert('افتح المقال أو الفيديو هنا — عدّل الرابط ليؤدي لصفحتك.');
+      })
+    });
+  </script>
+</body>
+</html>
